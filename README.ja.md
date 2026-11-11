@@ -44,5 +44,5 @@ MIT、[LICENSE](LICENSE) を参照。既存の Haiku の著作権表示は維持
 
 ## AI の利用について
 
-MacBook FnKey の一部は AI コーディングツール (OpenAI Codex) の支援を受けて
-開発されました。すべてのコードは作者がレビューし、テストしています。
+MacBook FnKey の一部は AI コーディングツール (OpenAI Codex) の支援を受けて開発しました。
+すべてのコードは作者がレビューし、テストしています。
