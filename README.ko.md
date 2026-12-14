@@ -26,6 +26,12 @@ x86_64 RenkuOS `r1~beta6_hrev60072_269_dirty` 전용입니다. 다른 시스템 
 패키지보다 우선합니다. 설치 전에 해당 테스트 파일만 옮기세요. [migration.md]
 (migration.md)를 참고하세요. 처음 설치하는 경우에는 필요 없습니다.
 
+또는 명령 한 줄로 설치할 수도 있습니다. 아키텍처에 맞는 저장소를 알아서 고릅니다([설명](https://github.com/rainygirl/renkuos-rappmarket/blob/main/README.ko.md)):
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/rainygirl/renkuos-rappmarket/main/install.sh | sh -s -- macbook_fnkey
+```
+
 ## 제거
 
 ```sh

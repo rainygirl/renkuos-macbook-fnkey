@@ -28,6 +28,12 @@ If you previously installed the manual test binaries under
 only those test files out before installing; see [migration.md](migration.md).
 New installations do not need this step.
 
+Or with one command, which picks the repository for the architecture by itself ([how it works](https://github.com/rainygirl/renkuos-rappmarket#install-with-one-command)):
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/rainygirl/renkuos-rappmarket/main/install.sh | sh -s -- macbook_fnkey
+```
+
 ## Remove
 
 ```sh

@@ -29,6 +29,12 @@ x86_64 RenkuOS `r1~beta6_hrev60072_269_dirty` 専用です。他のシステム�
 ください。[migration.md](migration.md) を参照してください。新規インストールでは
 不要です。
 
+または 1 行のコマンドでも入れられます。アーキテクチャに合うリポジトリを自動で選びます ([説明](https://github.com/rainygirl/renkuos-rappmarket/blob/main/README.ja.md)):
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/rainygirl/renkuos-rappmarket/main/install.sh | sh -s -- macbook_fnkey
+```
+
 ## アンインストール
 
 ```sh
