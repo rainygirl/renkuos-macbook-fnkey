@@ -30,8 +30,8 @@ version 1.0.0-1
 architecture x86_64
 summary "MacBook7,1 function keys and native MCP89 brightness control"
 description "Function keys for the 2010 MacBook7,1 ANSI keyboard. Includes patched USB HID and SMBIOS modules, a native MCP89 backlight driver and an input filter. F1/F2 brightness was verified on hardware. Reboot after installation or removal. Requires the matching RenkuOS system build."
-vendor rainygirl
-packager "rainygirl <rainygirl@gmail.com>"
+vendor RENKU
+packager "RENKU <renku@localhost>"
 licenses { "MIT" }
 copyrights { "2001-2026 Haiku, Inc. et al" "2026 rainygirl" }
 provides { macbook_fnkey = 1.0.0 }
