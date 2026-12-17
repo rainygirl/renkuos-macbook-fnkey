@@ -16,7 +16,7 @@ On x86_64 RenkuOS `r1~beta6_hrev60072_269_dirty-1`, run:
 sh package/build.sh /path/to/binaries
 ```
 
-The resulting `dist/macbook_fnkey-1.0.0-1-x86_64.hpkg` is a system package,
+The resulting `dist/macbook_fnkey-1.0.0-2-x86_64.hpkg` is a system package,
 with an exact base-system dependency. Newer module timestamps make packagefs
 select these modules over the base package. Removing it restores base files.
 No install script edits the boot script or automatically restarts input_server.
